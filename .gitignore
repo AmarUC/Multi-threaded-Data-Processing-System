@@ -1,0 +1,7 @@
+# Generated output files
+results-java.txt
+results-go.txt
+java/out/
+
+# Local tooling and rendered previews
+work/
